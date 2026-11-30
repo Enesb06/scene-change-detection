@@ -1,0 +1,25 @@
+# Python & Sanal Ortam
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+
+# Jupyter / Colab
+.ipynb_checkpoints/
+
+# Veri, Model Ağırlıkları ve Loglar (Repo şişmesin diye hariç tutulur)
+data/*
+!data/.gitkeep
+runs/*
+!runs/.gitkeep
+checkpoints/*
+!checkpoints/.gitkeep
+outputs/*.mp4
+
+# IDE ve Sistem Dosyaları
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

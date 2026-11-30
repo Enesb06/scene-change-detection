@@ -1,0 +1,22 @@
+# Deep Learning (PyTorch)
+torch>=2.1.0
+torchvision>=0.16.0
+
+# Görüntü İşleme & Veri Artırma (Augmentation)
+opencv-python-headless>=4.8.0
+albumentations>=1.3.1
+Pillow>=10.0.0
+
+# Veri Bilimi & Görselleştirme
+numpy>=1.24.0
+matplotlib>=3.7.0
+scikit-learn>=1.3.0
+
+# Takip, Konfigürasyon & Veri İndirme
+tensorboard>=2.14.0
+pyyaml>=6.0.1
+tqdm>=4.66.0
+datasets>=2.16.0
+
+# Test
+pytest>=7.4.0
